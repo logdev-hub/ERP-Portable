@@ -146,7 +146,7 @@ C:\ERP-Portable\
 1. **Abra o UniController.exe** localizado na pasta `UniServerZ`
 2. Você verá a tela principal com opções para iniciar os serviços
 
-![UniController Interface](./003.jpg)
+![UniController Interface](003.jpg)
 
 ### Passo 4: Iniciar os Serviços
 
@@ -155,7 +155,7 @@ Na janela do UniController:
 1. Clique em **"Start Apache"** (botão à direita se mostrará verde quando iniciado)
 2. Clique em **"Start MySQL"** (botão à direita se mostrará verde quando iniciado)
 
-![Serviços Iniciados](./004.jpg)
+![Serviços Iniciados](004.jpg)
 
 Aguarde alguns segundos para que os serviços iniciem completamente.
 
@@ -174,12 +174,12 @@ Aguarde alguns segundos para que os serviços iniciem completamente.
 3. Uma caixa de diálogo aparecerá pedindo para **"Enter new MySQL root password or press cancel"**
 4. Digite uma nova senha (recomendamos usar: **root** ou outra de sua escolha, mas **anote bem**)
 
-![Configuração de Senha MySQL](./002.jpg)
+![Configuração de Senha MySQL](002.jpg)
 
 5. Confirme clicando **OK**
 6. A mensagem **"MySQL root password changed"** aparecerá
 
-![Confirmação de Alteração](./003.jpg)
+![Confirmação de Alteração](003.jpg)
 
 ---
 
@@ -196,7 +196,7 @@ Após iniciar os serviços:
 
 Você verá a tela de login do Dolibarr v22.0.2
 
-![Tela de Login](./005.jpg)
+![Tela de Login](005.jpg)
 
 **Credenciais Padrão:**
 
