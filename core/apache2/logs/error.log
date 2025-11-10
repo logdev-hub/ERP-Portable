@@ -81,3 +81,9 @@
 [Mon Nov 10 19:05:59.997693 2025] [core:notice] [pid 30576:tid 624] AH00094: Command line: 'C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leandro.pereira/Desktop/UniServerZ/core/apache2 -f C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2'
 [Mon Nov 10 19:06:00.028930 2025] [mpm_winnt:notice] [pid 30576:tid 624] AH00418: Parent: Created child process 12232
 [Mon Nov 10 19:06:02.301171 2025] [mpm_winnt:notice] [pid 12232:tid 620] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 19:58:43.822771 2025] [core:warn] [pid 27796:tid 644] AH00098: pid file C:/Users/leandro.pereira/Desktop/ERP-Portable/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 19:58:43.994650 2025] [mpm_winnt:notice] [pid 27796:tid 644] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 19:58:43.994650 2025] [mpm_winnt:notice] [pid 27796:tid 644] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 19:58:43.994650 2025] [core:notice] [pid 27796:tid 644] AH00094: Command line: 'C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leandro.pereira/Desktop/ERP-Portable/core/apache2 -f C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2'
+[Mon Nov 10 19:58:44.025895 2025] [mpm_winnt:notice] [pid 27796:tid 644] AH00418: Parent: Created child process 2860
+[Mon Nov 10 19:58:46.259108 2025] [mpm_winnt:notice] [pid 2860:tid 604] AH00354: Child: Starting 150 worker threads.
