@@ -1,0 +1,83 @@
+[Sat Nov 08 18:10:08.859407 2025] [mpm_winnt:notice] [pid 21076:tid 468] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 18:10:08.859407 2025] [mpm_winnt:notice] [pid 21076:tid 468] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 18:10:08.859407 2025] [core:notice] [pid 21076:tid 468] AH00094: Command line: 'E:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d E:/UniServerZ/core/apache2 -f E:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d E:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 18:10:08.859407 2025] [mpm_winnt:notice] [pid 21076:tid 468] AH00418: Parent: Created child process 3920
+[Sat Nov 08 18:10:09.272462 2025] [mpm_winnt:notice] [pid 3920:tid 472] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 18:48:48.043171 2025] [core:warn] [pid 18700:tid 476] AH00098: pid file L:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 18:48:48.090653 2025] [mpm_winnt:notice] [pid 18700:tid 476] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 18:48:48.090653 2025] [mpm_winnt:notice] [pid 18700:tid 476] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 18:48:48.090653 2025] [core:notice] [pid 18700:tid 476] AH00094: Command line: 'L:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d L:/UniServerZ/core/apache2 -f L:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d L:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 18:48:48.103331 2025] [mpm_winnt:notice] [pid 18700:tid 476] AH00418: Parent: Created child process 5556
+[Sat Nov 08 18:48:48.660197 2025] [mpm_winnt:notice] [pid 5556:tid 472] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:06:33.676466 2025] [core:warn] [pid 16768:tid 448] AH00098: pid file L:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:06:33.742858 2025] [mpm_winnt:notice] [pid 16768:tid 448] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:06:33.742858 2025] [mpm_winnt:notice] [pid 16768:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:06:33.742858 2025] [core:notice] [pid 16768:tid 448] AH00094: Command line: 'L:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d L:/UniServerZ/core/apache2 -f L:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d L:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:06:33.742858 2025] [mpm_winnt:notice] [pid 16768:tid 448] AH00418: Parent: Created child process 13128
+[Sat Nov 08 19:06:34.094328 2025] [mpm_winnt:notice] [pid 13128:tid 472] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:09:10.202998 2025] [core:warn] [pid 9704:tid 492] AH00098: pid file F:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:09:10.237119 2025] [mpm_winnt:notice] [pid 9704:tid 492] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:09:10.237119 2025] [mpm_winnt:notice] [pid 9704:tid 492] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:09:10.237119 2025] [core:notice] [pid 9704:tid 492] AH00094: Command line: 'F:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d F:/UniServerZ/core/apache2 -f F:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d F:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:09:10.237119 2025] [mpm_winnt:notice] [pid 9704:tid 492] AH00418: Parent: Created child process 21372
+[Sat Nov 08 19:09:10.664987 2025] [mpm_winnt:notice] [pid 21372:tid 456] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:11:57.618413 2025] [core:warn] [pid 10532:tid 480] AH00098: pid file F:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:11:57.661738 2025] [mpm_winnt:notice] [pid 10532:tid 480] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:11:57.661738 2025] [mpm_winnt:notice] [pid 10532:tid 480] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:11:57.661738 2025] [core:notice] [pid 10532:tid 480] AH00094: Command line: 'F:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d F:/UniServerZ/core/apache2 -f F:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d F:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:11:57.661738 2025] [mpm_winnt:notice] [pid 10532:tid 480] AH00418: Parent: Created child process 5668
+[Sat Nov 08 19:11:58.028387 2025] [mpm_winnt:notice] [pid 5668:tid 448] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:30:11.791563 2025] [core:warn] [pid 14200:tid 476] AH00098: pid file Z:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:30:11.828568 2025] [mpm_winnt:notice] [pid 14200:tid 476] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:30:11.828568 2025] [mpm_winnt:notice] [pid 14200:tid 476] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:30:11.828568 2025] [core:notice] [pid 14200:tid 476] AH00094: Command line: 'Z:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d Z:/UniServerZ/core/apache2 -f Z:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d Z:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:30:11.833564 2025] [mpm_winnt:notice] [pid 14200:tid 476] AH00418: Parent: Created child process 19428
+[Sat Nov 08 19:30:12.364482 2025] [mpm_winnt:notice] [pid 19428:tid 516] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:40:37.629845 2025] [core:warn] [pid 18064:tid 472] AH00098: pid file F:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:40:37.959465 2025] [mpm_winnt:notice] [pid 18064:tid 472] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:40:37.959465 2025] [mpm_winnt:notice] [pid 18064:tid 472] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:40:37.959465 2025] [core:notice] [pid 18064:tid 472] AH00094: Command line: 'F:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d F:/UniServerZ/core/apache2 -f F:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d F:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:40:37.959465 2025] [mpm_winnt:notice] [pid 18064:tid 472] AH00418: Parent: Created child process 19940
+[Sat Nov 08 19:40:38.463404 2025] [mpm_winnt:notice] [pid 19940:tid 460] AH00354: Child: Starting 150 worker threads.
+[Sat Nov 08 19:43:01.302584 2025] [core:warn] [pid 8980:tid 492] AH00098: pid file F:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Sat Nov 08 19:43:01.361296 2025] [mpm_winnt:notice] [pid 8980:tid 492] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Sat Nov 08 19:43:01.361296 2025] [mpm_winnt:notice] [pid 8980:tid 492] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Sat Nov 08 19:43:01.361296 2025] [core:notice] [pid 8980:tid 492] AH00094: Command line: 'F:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d F:/UniServerZ/core/apache2 -f F:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d F:\\UniServerZ\\core\\apache2'
+[Sat Nov 08 19:43:01.363302 2025] [mpm_winnt:notice] [pid 8980:tid 492] AH00418: Parent: Created child process 10460
+[Sat Nov 08 19:43:01.813544 2025] [mpm_winnt:notice] [pid 10460:tid 476] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 13:22:59.362668 2025] [core:warn] [pid 9264:tid 524] AH00098: pid file G:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 13:23:00.803723 2025] [mpm_winnt:notice] [pid 9264:tid 524] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 13:23:00.803723 2025] [mpm_winnt:notice] [pid 9264:tid 524] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 13:23:00.803723 2025] [core:notice] [pid 9264:tid 524] AH00094: Command line: 'G:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d G:/UniServerZ/core/apache2 -f G:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d G:\\UniServerZ\\core\\apache2'
+[Mon Nov 10 13:23:00.831531 2025] [mpm_winnt:notice] [pid 9264:tid 524] AH00418: Parent: Created child process 18572
+[Mon Nov 10 13:23:04.972465 2025] [mpm_winnt:notice] [pid 18572:tid 512] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 13:25:24.463409 2025] [core:warn] [pid 25504:tid 536] AH00098: pid file G:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 13:25:24.812002 2025] [mpm_winnt:notice] [pid 25504:tid 536] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 13:25:24.812002 2025] [mpm_winnt:notice] [pid 25504:tid 536] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 13:25:24.812002 2025] [core:notice] [pid 25504:tid 536] AH00094: Command line: 'G:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d G:/UniServerZ/core/apache2 -f G:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d G:\\UniServerZ\\core\\apache2'
+[Mon Nov 10 13:25:24.836831 2025] [mpm_winnt:notice] [pid 25504:tid 536] AH00418: Parent: Created child process 28580
+[Mon Nov 10 13:25:27.351178 2025] [mpm_winnt:notice] [pid 28580:tid 544] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 13:26:20.747544 2025] [core:warn] [pid 15568:tid 528] AH00098: pid file G:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 13:26:20.851825 2025] [mpm_winnt:notice] [pid 15568:tid 528] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 13:26:20.852818 2025] [mpm_winnt:notice] [pid 15568:tid 528] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 13:26:20.852818 2025] [core:notice] [pid 15568:tid 528] AH00094: Command line: 'G:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d G:/UniServerZ/core/apache2 -f G:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d G:\\UniServerZ\\core\\apache2'
+[Mon Nov 10 13:26:20.872681 2025] [mpm_winnt:notice] [pid 15568:tid 528] AH00418: Parent: Created child process 18844
+[Mon Nov 10 13:26:22.683187 2025] [mpm_winnt:notice] [pid 18844:tid 508] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 14:55:08.079331 2025] [core:warn] [pid 5776:tid 508] AH00098: pid file G:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 14:55:08.751944 2025] [mpm_winnt:notice] [pid 5776:tid 508] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 14:55:08.751944 2025] [mpm_winnt:notice] [pid 5776:tid 508] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 14:55:08.751944 2025] [core:notice] [pid 5776:tid 508] AH00094: Command line: 'G:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d G:/UniServerZ/core/apache2 -f G:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d G:\\UniServerZ\\core\\apache2'
+[Mon Nov 10 14:55:08.773932 2025] [mpm_winnt:notice] [pid 5776:tid 508] AH00418: Parent: Created child process 9472
+[Mon Nov 10 14:55:10.349809 2025] [mpm_winnt:notice] [pid 9472:tid 484] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 18:41:40.496814 2025] [core:warn] [pid 3236:tid 544] AH00098: pid file G:/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 18:41:41.042235 2025] [mpm_winnt:notice] [pid 3236:tid 544] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 18:41:41.042235 2025] [mpm_winnt:notice] [pid 3236:tid 544] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 18:41:41.042235 2025] [core:notice] [pid 3236:tid 544] AH00094: Command line: 'G:\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d G:/UniServerZ/core/apache2 -f G:\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d G:\\UniServerZ\\core\\apache2'
+[Mon Nov 10 18:41:41.084030 2025] [mpm_winnt:notice] [pid 3236:tid 544] AH00418: Parent: Created child process 23568
+[Mon Nov 10 18:41:44.776297 2025] [mpm_winnt:notice] [pid 23568:tid 604] AH00354: Child: Starting 150 worker threads.
+[Mon Nov 10 19:05:59.669556 2025] [core:warn] [pid 30576:tid 624] AH00098: pid file C:/Users/leandro.pereira/Desktop/UniServerZ/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Mon Nov 10 19:05:59.997693 2025] [mpm_winnt:notice] [pid 30576:tid 624] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Mon Nov 10 19:05:59.997693 2025] [mpm_winnt:notice] [pid 30576:tid 624] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Mon Nov 10 19:05:59.997693 2025] [core:notice] [pid 30576:tid 624] AH00094: Command line: 'C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leandro.pereira/Desktop/UniServerZ/core/apache2 -f C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leandro.pereira\\Desktop\\UniServerZ\\core\\apache2'
+[Mon Nov 10 19:06:00.028930 2025] [mpm_winnt:notice] [pid 30576:tid 624] AH00418: Parent: Created child process 12232
+[Mon Nov 10 19:06:02.301171 2025] [mpm_winnt:notice] [pid 12232:tid 620] AH00354: Child: Starting 150 worker threads.

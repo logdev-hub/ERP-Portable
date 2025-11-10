@@ -1,0 +1,285 @@
+2025-11-08T21:09:47.585878Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T21:09:47.734379Z 0 [System] [MY-010116] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 10856
+2025-11-08T21:09:47.777619Z 0 [Warning] [MY-010075] [Server] No existing UUID has been found, so we assume that this is the first time that this server has been started. Generating a new UUID: 41e97cb0-bce7-11f0-9cc1-706979a69c7b.
+2025-11-08T21:09:47.788581Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T21:09:56.391613Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T21:09:57.978147Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T21:09:57.979517Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T21:09:58.628068Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T21:09:58.628322Z 0 [System] [MY-010931] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T21:10:12.988852Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T21:10:13.128840Z 0 [System] [MY-010116] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 11784
+2025-11-08T21:10:13.202138Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T21:10:19.914174Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T21:10:22.236173Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T21:10:22.241335Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T21:10:22.510304Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T21:10:22.510865Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T21:10:22.779346Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T21:10:22.779551Z 0 [System] [MY-010931] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T21:46:57.138558Z 22 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T21:46:57.139546Z 0 [System] [MY-013105] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T21:46:58.158397Z 0 [System] [MY-010910] [Server] E:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T21:46:58.160388Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T21:48:31.314286Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T21:48:31.495015Z 0 [System] [MY-010116] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 18488
+2025-11-08T21:48:31.523407Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T21:48:38.123609Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T21:48:39.415653Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T21:48:39.416363Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T21:48:39.557671Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T21:48:39.557948Z 0 [System] [MY-010931] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T21:48:51.680363Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T21:48:51.860605Z 0 [System] [MY-010116] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 11020
+2025-11-08T21:48:51.935443Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T21:48:58.981760Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T21:48:59.867024Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T21:48:59.872382Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T21:48:59.968961Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T21:48:59.970142Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T21:49:00.280484Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T21:49:00.280755Z 0 [System] [MY-010931] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T21:56:14.350702Z 67 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T21:56:14.351536Z 0 [System] [MY-013105] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T21:56:18.162888Z 0 [System] [MY-010910] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T21:56:18.165161Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:06:14.656972Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:06:14.866400Z 0 [System] [MY-010116] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 16808
+2025-11-08T22:06:14.894180Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:06:22.595061Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:06:24.019021Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:06:24.019921Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:06:24.170741Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:06:24.170944Z 0 [System] [MY-010931] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:06:38.341576Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:06:38.469460Z 0 [System] [MY-010116] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 19304
+2025-11-08T22:06:38.536865Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:06:47.497812Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:06:48.785429Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T22:06:48.789327Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T22:06:48.916216Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:06:48.917251Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:06:49.082078Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:06:49.082301Z 0 [System] [MY-010931] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:07:49.629895Z 16 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:07:49.630674Z 0 [System] [MY-013105] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:07:50.557191Z 0 [System] [MY-010910] [Server] L:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:07:50.559307Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:08:51.532847Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:08:51.657305Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 21364
+2025-11-08T22:08:51.687673Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:09:00.090159Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:09:01.712654Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:09:01.713271Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:09:02.018517Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:09:02.018768Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:09:13.964295Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:09:14.174591Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 1724
+2025-11-08T22:09:14.246193Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:09:22.822037Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:09:24.164257Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T22:09:24.168472Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T22:09:24.492090Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:09:24.492755Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:09:24.692789Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:09:24.693086Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:09:42.219121Z 8 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:09:42.219914Z 0 [System] [MY-013105] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:09:43.550832Z 0 [System] [MY-010910] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:09:43.552703Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:11:38.125712Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:11:38.395041Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 3804
+2025-11-08T22:11:38.423860Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:11:46.764595Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:11:48.181939Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:11:48.182506Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:11:48.395681Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:11:48.395959Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:12:01.819572Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:12:01.972000Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 728
+2025-11-08T22:12:01.999135Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:12:10.510190Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:12:11.710905Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T22:12:11.716343Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T22:12:11.849248Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:12:11.849969Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:12:12.158764Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:12:12.159019Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:28:17.027956Z 20 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:28:17.028836Z 0 [System] [MY-013105] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:28:18.422501Z 0 [System] [MY-010910] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:28:18.424572Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:29:53.657471Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:29:53.800652Z 0 [System] [MY-010116] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 13656
+2025-11-08T22:29:53.831848Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:30:02.044669Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:30:03.456209Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:30:03.456853Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:30:03.623854Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:30:03.624223Z 0 [System] [MY-010931] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:30:15.624831Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:30:15.815294Z 0 [System] [MY-010116] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 18884
+2025-11-08T22:30:15.843510Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:30:24.016160Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:30:25.445726Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T22:30:25.449952Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T22:30:25.548232Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:30:25.548809Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:30:25.770780Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:30:25.771064Z 0 [System] [MY-010931] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:39:24.544150Z 21 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:39:24.544969Z 0 [System] [MY-013105] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:39:25.817377Z 0 [System] [MY-010910] [Server] Z:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:39:25.819336Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:40:15.613784Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:40:15.783943Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 17000
+2025-11-08T22:40:15.814327Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:40:24.016414Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:40:25.516179Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:40:25.516794Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:40:25.669605Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:40:25.669871Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:40:33.890568Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:40:34.096117Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 13468
+2025-11-08T22:40:34.124644Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:40:42.745342Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:40:43.949936Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-08T22:40:43.954139Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-08T22:40:44.221022Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:40:44.221597Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:40:44.380477Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:40:44.380765Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:41:53.110604Z 13 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:41:53.111461Z 0 [System] [MY-013105] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:41:54.689278Z 0 [System] [MY-010910] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:41:54.691074Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-08T22:42:48.563591Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-08T22:42:48.704964Z 0 [System] [MY-010116] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 3600
+2025-11-08T22:42:49.028473Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-08T22:42:57.227226Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-08T22:42:58.707471Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-08T22:42:58.708035Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-08T22:42:58.958108Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-08T22:42:58.958301Z 0 [System] [MY-010931] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-08T22:43:18.818281Z 9 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-08T22:43:18.819234Z 0 [System] [MY-013105] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-08T22:43:19.879030Z 0 [System] [MY-010910] [Server] F:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-08T22:43:19.881001Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T16:22:11.940636Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T16:22:12.282526Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 13660
+2025-11-10T16:22:12.436712Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T16:22:21.322990Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T16:22:23.623478Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T16:22:23.625554Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T16:22:23.870076Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T16:22:23.870667Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T16:22:49.580458Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T16:22:49.730894Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 17508
+2025-11-10T16:22:49.802358Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T16:22:55.333793Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T16:22:59.190282Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-10T16:22:59.197871Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-10T16:22:59.583204Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T16:22:59.586258Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T16:22:59.957138Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T16:22:59.957489Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T16:25:06.673762Z 21 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-10T16:25:06.676044Z 0 [System] [MY-013105] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-10T16:25:07.864547Z 0 [System] [MY-010910] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-10T16:25:07.868608Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T16:25:28.400634Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T16:25:28.703672Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 21404
+2025-11-10T16:25:29.172651Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T16:25:38.858100Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T16:25:47.898796Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T16:25:47.901013Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T16:25:48.098346Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T16:25:48.098690Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T16:26:03.572748Z 8 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-10T16:26:03.574757Z 0 [System] [MY-013105] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-10T16:26:05.163961Z 0 [System] [MY-010910] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-10T16:26:05.168579Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T16:26:15.178882Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T16:26:15.339423Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 26380
+2025-11-10T16:26:15.394974Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T16:26:19.297139Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T16:26:28.616971Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T16:26:28.619150Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T16:26:28.874078Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T16:26:28.874665Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T16:27:28.279327Z 14 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-10T16:27:28.281667Z 0 [System] [MY-013105] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-10T16:27:29.522430Z 0 [System] [MY-010910] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-10T16:27:29.525795Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T17:54:20.440386Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T17:54:20.593462Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 8736
+2025-11-10T17:54:20.725237Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T17:54:30.911457Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T17:54:39.076103Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T17:54:39.077968Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T17:54:39.265534Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T17:54:39.265892Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T17:55:00.673328Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T17:55:00.858624Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 20432
+2025-11-10T17:55:00.952584Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T17:55:05.418198Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T17:55:13.474932Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-10T17:55:13.480234Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-10T17:55:13.693987Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T17:55:13.695673Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T17:55:13.858707Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T17:55:13.859067Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T18:18:26.004844Z 17 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-10T18:18:26.006963Z 0 [System] [MY-013105] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-10T18:18:27.034062Z 0 [System] [MY-010910] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-10T18:18:27.037521Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T21:40:57.925960Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T21:40:58.240387Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 19140
+2025-11-10T21:40:58.640609Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T21:41:06.665533Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T21:41:12.702265Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T21:41:12.703338Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T21:41:12.886258Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T21:41:12.886754Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T21:41:27.397120Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T21:41:28.408162Z 0 [System] [MY-010116] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 24964
+2025-11-10T21:41:28.492055Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T21:41:32.476639Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T21:41:36.954223Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-10T21:41:36.960967Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-10T21:41:37.211305Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T21:41:37.212807Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T21:41:37.463341Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T21:41:37.463924Z 0 [System] [MY-010931] [Server] G:\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T22:02:43.495229Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T22:02:43.655603Z 0 [System] [MY-010116] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 24600
+2025-11-10T22:02:43.736189Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T22:02:45.815726Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T22:02:47.542820Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-10T22:02:47.547526Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-10T22:02:47.678998Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T22:02:47.679851Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T22:02:47.829690Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T22:02:47.830239Z 0 [System] [MY-010931] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T22:03:01.029927Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T22:03:01.174165Z 0 [System] [MY-010116] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 22632
+2025-11-10T22:03:01.217440Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T22:03:02.353540Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T22:03:04.304202Z 0 [System] [MY-010229] [Server] Starting XA crash recovery...
+2025-11-10T22:03:04.310591Z 0 [System] [MY-010232] [Server] XA crash recovery finished.
+2025-11-10T22:03:04.445786Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T22:03:04.446520Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T22:03:04.539894Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T22:03:04.540168Z 0 [System] [MY-010931] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
+2025-11-10T22:05:14.115873Z 13 [System] [MY-013172] [Server] Received SHUTDOWN from user root. Shutting down mysqld (Version: 8.2.0).
+2025-11-10T22:05:14.116489Z 0 [System] [MY-013105] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe: Normal shutdown.
+2025-11-10T22:05:15.571038Z 0 [System] [MY-010910] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe: Shutdown complete (mysqld 8.2.0)  MySQL Community Server - GPL.
+2025-11-10T22:05:15.574404Z 0 [System] [MY-015016] [Server] MySQL Server - end.
+2025-11-10T22:05:45.641823Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2025-11-10T22:05:46.085800Z 0 [System] [MY-010116] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe (mysqld 8.2.0) starting as process 16924
+2025-11-10T22:05:46.161886Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2025-11-10T22:05:47.546927Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2025-11-10T22:05:49.755249Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2025-11-10T22:05:49.755980Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2025-11-10T22:05:49.839344Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2025-11-10T22:05:49.839625Z 0 [System] [MY-010931] [Server] C:\Users\leandro.pereira\Desktop\UniServerZ\core\mysql\bin\mysqld_z.exe: ready for connections. Version: '8.2.0'  socket: ''  port: 3306  MySQL Community Server - GPL.
