@@ -87,3 +87,15 @@
 [Mon Nov 10 19:58:43.994650 2025] [core:notice] [pid 27796:tid 644] AH00094: Command line: 'C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leandro.pereira/Desktop/ERP-Portable/core/apache2 -f C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leandro.pereira\\Desktop\\ERP-Portable\\core\\apache2'
 [Mon Nov 10 19:58:44.025895 2025] [mpm_winnt:notice] [pid 27796:tid 644] AH00418: Parent: Created child process 2860
 [Mon Nov 10 19:58:46.259108 2025] [mpm_winnt:notice] [pid 2860:tid 604] AH00354: Child: Starting 150 worker threads.
+[Fri Nov 21 15:56:45.765114 2025] [core:warn] [pid 16368:tid 496] AH00098: pid file C:/Users/leper/OneDrive/Documentos/GitHub/ERP-Portable/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Nov 21 15:56:46.130063 2025] [mpm_winnt:notice] [pid 16368:tid 496] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Fri Nov 21 15:56:46.130063 2025] [mpm_winnt:notice] [pid 16368:tid 496] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Nov 21 15:56:46.130063 2025] [core:notice] [pid 16368:tid 496] AH00094: Command line: 'C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leper/OneDrive/Documentos/GitHub/ERP-Portable/core/apache2 -f C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2'
+[Fri Nov 21 15:56:46.130063 2025] [mpm_winnt:notice] [pid 16368:tid 496] AH00418: Parent: Created child process 9264
+[Fri Nov 21 15:56:46.841769 2025] [mpm_winnt:notice] [pid 9264:tid 496] AH00354: Child: Starting 150 worker threads.
+[Fri Nov 21 15:59:53.515316 2025] [core:warn] [pid 11792:tid 448] AH00098: pid file C:/Users/leper/OneDrive/Documentos/GitHub/ERP-Portable/core/apache2/logs/httpd.pid overwritten -- Unclean shutdown of previous Apache run?
+[Fri Nov 21 15:59:53.531288 2025] [mpm_winnt:notice] [pid 11792:tid 448] AH00455: Apache/2.4.58 (Win64) PHP/8.3.0 configured -- resuming normal operations
+[Fri Nov 21 15:59:53.531288 2025] [mpm_winnt:notice] [pid 11792:tid 448] AH00456: Apache Lounge VS17 Server built: Oct 18 2023 13:03:18
+[Fri Nov 21 15:59:53.531288 2025] [core:notice] [pid 11792:tid 448] AH00094: Command line: 'C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2\\bin\\httpd_z.exe -d C:/Users/leper/OneDrive/Documentos/GitHub/ERP-Portable/core/apache2 -f C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2\\conf\\httpd.conf -d C:\\Users\\leper\\OneDrive\\Documentos\\GitHub\\ERP-Portable\\core\\apache2'
+[Fri Nov 21 15:59:53.547362 2025] [mpm_winnt:notice] [pid 11792:tid 448] AH00418: Parent: Created child process 6576
+[Fri Nov 21 15:59:53.896470 2025] [mpm_winnt:notice] [pid 6576:tid 444] AH00354: Child: Starting 150 worker threads.
