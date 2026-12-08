@@ -1,5 +1,7 @@
 # ERP-Portable
 
+> **Tema:** IA e Tecnologia · [👤 Perfil de Leandro Pereira](https://github.com/logdev-hub)
+
 Um projeto inovador que implementa o **Dolibarr ERP CRM** de forma portátil, permitindo executar um sistema completo de gestão empresarial diretamente de um pendrive ou computador sem necessidade de instalação tradicional.
 
 ## 📋 Índice
